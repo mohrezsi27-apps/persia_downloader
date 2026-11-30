@@ -1,7 +1,7 @@
 {
   "versionCode": 1,
   "versionName": "27.0",
-  "apkUrl": "https://row.github.com/mohrezsi27-apps/persia_downloader/update.json",
+  "apkUrl": "https://raw.githubusercontent.com/mohrezsi27-apps/persia_downloader/refs/heads/main/update.json",
   "sha256": "",
   "changelogFa": "بهبود سرعت دانلود و پشتیبانی کامل از لینک‌های شبکه‌های اجتماعی",
   "changelogEn": "Faster downloads and enhanced social media link support"
