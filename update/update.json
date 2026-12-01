@@ -1,7 +1,7 @@
 {
   "versionCode": 1,
   "versionName": "27.0",
-  "apkUrl": "https://raw.githubusercontent.com/mohrezsi27-apps/persia_downloader/refs/heads/main/update/update.json",
+  "apkUrl": "https://raw.githubusercontent.com/mohrezsi27-apps/persia_downloader/refs/heads/main/download/releases/PersiaDownloader_v27.0.apk",
   "sha256": "036346C96C19D9DB6FE7C63451470EFDD1F5EA21D24BB234560A28049AB623D9",
   "changelogFa": "انتشار نخست نسخه ۲۷.۰ Persia Downloader با دانلود چندتکه‌ای، پشتیبانی HLS، زمان‌بندی دولایه در حالت بسته، پنل شناور، انتخاب تصویری اسلایدها و استخراج صدا از ویدیو.",
   "changelogEn": "Initial release of Persia Downloader v27.0 featuring multi-segment downloads, HLS support, dual-layer background scheduling, floating panel, visual slide picker, and video audio extraction."
