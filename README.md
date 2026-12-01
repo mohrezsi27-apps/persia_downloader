@@ -2,9 +2,8 @@
 
 # Persia Downloader
 
-**Fast, lightweight multi-segment
-download manager for Android**  
-**مدیریت دانلود سریع، سبک و هوشمند برای اندروید**
+**Fast, lightweight multi-segment download manager**  
+**مدیریت دانلود سریع، سبک و هوشمند**
 
 [![Version](https://img.shields.io/badge/Version-27.0-0EA5E9?style=for-the-badge)](https://github.com/mohrezsi27-apps/persia_downloader)
 [![Android](https://img.shields.io/badge/Android-8.0%2B%20(API%2026%E2%80%9336)-22C55E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mohrezsi27-apps/persia_downloader)
@@ -33,7 +32,7 @@ download manager for Android**
 * **Customizable & Verified:** Persian/English UI, Day/Night themes, text scaling, and SHA-256 verified in-app updates.
 
 ### Supported Sources
-Direct links, HLS (`.m3u8`), Aparat, TikTok, X (Twitter), Reddit, Telegram, Pinterest, Facebook, SoundCloud, and Vimeo. *(Instagram and YouTube are not supported.)*
+Direct links, HLS (`.m3u8`), Aparat, TikTok, X (Twitter), Reddit, Telegram, Pinterest, and Vimeo. *(Instagram and YouTube are not supported.)*
 
 ### Quick Setup
 1. Download and install [**PersiaDownloader_v27.0.apk**](https://raw.githubusercontent.com/mohrezsi27-apps/persia_downloader/refs/heads/main/download/releases/PersiaDownloader_v27.0.apk) (Android 8.0+).
@@ -59,7 +58,7 @@ Direct links, HLS (`.m3u8`), Aparat, TikTok, X (Twitter), Reddit, Telegram, Pint
 * **شخصی‌سازی و بروزرسانی ایمن:** دو‌زبانه (پارسی/انگلیسی)، پوسته روز/شب، تنظیم اندازه متن و بروزرسانی داخلی با تایید **SHA-256**.
 
 ### منابع پشتیبانی‌شده
-لینک‌های مستقیم، استریم‌های HLS (`.m3u8`)، آپارات، تیک‌تاک، ایکس (توییتر)، ردیت، تلگرام، پینترست، فیس‌بوک، ساندکلاد و ویمیو. *(اینستاگرام و یوتیوب پشتیبانی نمی‌شوند.)*
+لینک‌های مستقیم، استریم‌های HLS (`.m3u8`)، آپارات، تیک‌تاک، ایکس (توییتر)، ردیت، تلگرام، پینترست، و ویمیو. *(اینستاگرام و یوتیوب پشتیبانی نمی‌شوند.)*
 
 ### نصب سریع
 1. فایل [**PersiaDownloader_v27.0.apk**](https://raw.githubusercontent.com/mohrezsi27-apps/persia_downloader/refs/heads/main/download/releases/PersiaDownloader_v27.0.apk) را دریافت و نصب کنید (اندروید ۸ به بالا).
