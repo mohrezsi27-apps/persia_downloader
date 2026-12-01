@@ -2,7 +2,8 @@
 
 # Persia Downloader
 
-**Fast, lightweight multi-segment download manager for Android**  
+**Fast, lightweight multi-segment
+download manager for Android**  
 **مدیریت دانلود سریع، سبک و هوشمند برای اندروید**
 
 [![Version](https://img.shields.io/badge/Version-27.0-0EA5E9?style=for-the-badge)](https://github.com/mohrezsi27-apps/persia_downloader)
